@@ -1,0 +1,10 @@
+pandas
+matplotlib
+datetime
+streamlit
+yfinance
+pillow
+plotly
+pandas_datareader
+numpy
+plotly
